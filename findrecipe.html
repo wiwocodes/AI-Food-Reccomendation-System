@@ -1,0 +1,40 @@
+<link rel="stylesheet" href="style.css">
+
+<div class="headerbar">
+    <a class="active" href="home.html" class="cta-link" >Home</a>
+        <a href="findrecipe.html" class="cta-link">Find Recipes</a>
+        <a href = "login.html" class="account" class="cta-link">Log In</a>
+        <a href = "signup.html" class="account" class="cta-link">Sign Up</a>
+</div>
+<html>
+<body>
+        <main class ="page">
+        <div class = "input"> 
+            <div id="searchSection">
+
+            
+                <div class="textintro">
+                    <h1>Please add what ingredients you have around the house currently.</h1>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="aiInput" class="chat-input" placeholder="Please input any ingredient..." />
+                    <button id="aiBtn" class="send-btn">➤</button>
+                </div>
+            </div>
+
+            <div id="resultSection" class="output" style="display:none;">
+                <div class="popup">
+                    <span id="closeModal">X</span>
+                    <h2>Recipe Suggestions:</h2>
+                    <div id="recipeOutput"></div>
+                    <button id="backBtn">Back</button>
+                </div>
+            
+            </div>
+
+       
+
+</main>
+<script src="findrecipe.js"></script>
+</body>
+</html>
